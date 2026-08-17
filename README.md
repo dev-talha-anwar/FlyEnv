@@ -213,7 +213,7 @@ Finally, a fast, native environment for Windows developers.
 
 ### macOS
 
-* **Homebrew:** `brew install flyenv`
+* **Homebrew:** `brew install --cask flyenv`
 * **DMG (Intel):** [FlyEnv-4.18.0.dmg](https://github.com/xpf0000/FlyEnv/releases/download/v4.18.0/FlyEnv-4.18.0.dmg)
 * **DMG (Apple Silicon):** [FlyEnv-4.18.0-arm64.dmg](https://github.com/xpf0000/FlyEnv/releases/download/v4.18.0/FlyEnv-4.18.0-arm64.dmg)
 
